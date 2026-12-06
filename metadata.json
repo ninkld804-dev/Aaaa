@@ -1,6 +1,6 @@
 {
-  "name": "Tank Craft",
-  "description": "เกมประดิษฐ์และประกอบรถถังฟิสิกส์ 2D/3D ปรับแต่งแผ่นเกราะเหล็ก อาวุธ กระสุน และขับลุยสมรภูมิจำลอง",
+  "name": "Military Tycoon",
+  "description": "เกมบริหารฐานทัพทหาร สร้างและอัปเกรดอาคาร ฝึกทหาร รถถัง เครื่องบินเจ็ต วิจัยเทคโนโลยี และออกรบตามภารกิจ",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

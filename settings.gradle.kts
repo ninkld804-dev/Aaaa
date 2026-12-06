@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Tank Craft"
+rootProject.name = "Military Tycoon"
 
 include(":app")
