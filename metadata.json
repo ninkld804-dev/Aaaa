@@ -1,6 +1,0 @@
-{
-  "name": "Tank Craft",
-  "description": "เกมประดิษฐ์และประกอบรถถังฟิสิกส์ 2D/3D ปรับแต่งแผ่นเกราะเหล็ก อาวุธ กระสุน และขับลุยสมรภูมิจำลอง",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
